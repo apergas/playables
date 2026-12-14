@@ -51,15 +51,15 @@
     {
       "id": "plop",
       "title": "¡Plop!",
-      "summary": "Deja caer criaturas en el tarro y junta dos iguales para que se fundan en algo más grande. De la Gota de rocío al Dragón pequeño, sin que el tarro rebose.",
-      "description": "Suelta una criatura, mira cómo rueda y espera el ¡plop!: dos iguales que se tocan se funden en la siguiente de la cadena. Ocho criaturas, de la diminuta Gota de rocío al Dragón pequeño, y si juntas dos dragones desaparecen en un destello que vale 500 puntos.\n\nEncadena fusiones seguidas para multiplicar los puntos hasta ×3, pero vigila la línea roja: si una criatura se queda tres segundos por encima, el tarro rebosa y se acabó.\n\nCuando se pone feo, tira de ayudas: «Romper» quita del tarro la criatura que toques y «Cambiar» cambia la que espera por la siguiente. Se ganan jugando bien.\n\nTu récord, el tarro a medias y el bestiario de criaturas descubiertas se guardan solos. Pensado para el móvil en vertical y se instala con su icono, aunque en el ordenador se juega igual de bien con el ratón o el teclado.",
+      "summary": "Un tarro de cristal en el escritorio de un niño, de noche, lleno de bichos que ha cazado. Deja caer criaturas, junta dos iguales y mira cómo se funden en algo más grande, de la Gota de rocío al Dragón pequeño.",
+      "description": "Suelta una criatura, mira cómo rebota y espera el ¡plop!: dos iguales que se tocan se funden en la siguiente de la cadena. Ocho criaturas redondas y blanditas, de la diminuta Gota de rocío al Dragón pequeño, que se achatan y hacen «clack» al chocar como juguetes de verdad.\n\nEncadena fusiones para multiplicar los puntos hasta ×3 y verás las chispas volar hasta el marcador. Junta dos Dragones y despegan en una estela de fuego, estallan en lo alto y hacen temblar la pantalla: 500 puntos de golpe. Pero vigila la línea: si una criatura se queda tres segundos por encima, el tarro rebosa y se acabó.\n\nCuando se pone feo, tira de ayudas: «Romper» quita del tarro la criatura que toques y «Cambiar» cambia la que espera. Se cargan jugando bien, y una barrita bajo cada botón te dice cuánto falta para la siguiente.\n\nCada criatura nueva que descubres se pega en el Álbum como un cromo, con la nota que el niño apuntó al cazarla. ¿Conseguirás los ocho? Tu récord, el tarro a medias y el álbum se guardan solos. Pensado para el móvil en vertical y se instala con su icono, aunque en el ordenador se juega igual de bien con el ratón o el teclado.",
       "engine": "Godot 4",
       "platforms": [
         "Navegador",
         "Móvil"
       ],
       "players": "1",
-      "version": "0.4.0",
+      "version": "0.6.0",
       "tags": [
         "Puzle",
         "Fusión",
