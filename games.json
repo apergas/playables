@@ -189,24 +189,25 @@
     {
       "id": "keep-pushing-f1",
       "title": "Keep Pushing F1",
-      "summary": "Carrera de monoplazas en el circuito Sierra Alta: sales décimo y tienes 3 vueltas contra 9 rivales para remontar, usando el impulso ERS.",
-      "description": "Pilotas un monoplaza en Sierra Alta y sales desde la décima posición de la parrilla. Completa las 3 vueltas contra 9 rivales y termina lo más arriba que puedas en la clasificación. Acelera, frena y gira con el teclado, usa el impulso ERS y cambia de cámara durante la carrera. En pantalla tienes el minimapa del circuito, la posición, la vuelta y el velocímetro. Se juega en el navegador, sin instalar nada.",
+      "summary": "Carrera de monoplazas en el circuito Sierra Alta: sales séptimo y tienes 3 vueltas contra 11 rivales para remontar, usando el impulso ERS.",
+      "description": "Pilotas un monoplaza en Sierra Alta y sales desde la séptima posición de la parrilla, con 12 coches en pista. Completa las 3 vueltas y termina lo más arriba que puedas en la clasificación. Acelera, frena y gira con el teclado o con los botones táctiles, usa el impulso ERS y cambia de cámara durante la carrera. En pantalla tienes el minimapa del circuito, la posición, la vuelta y el velocímetro. Se juega en el navegador, sin instalar nada.",
       "engine": "",
-      "platforms": ["Navegador"],
+      "platforms": ["Navegador", "Móvil"],
       "players": "1",
       "version": "",
       "tags": ["Carreras", "Arcade", "3D"],
       "playUrl": "https://keeppushingf1.netlify.app/",
       "repoUrl": "",
       "cover": "",
-      "screenshots": [],
+      "screenshots": ["img/keep-pushing-f1/1.jpg", "img/keep-pushing-f1/2.jpg", "img/keep-pushing-f1/3.jpg"],
       "controls": [
         {"key": "W / ↑", "action": "Acelerar"},
         {"key": "S / ↓", "action": "Frenar"},
         {"key": "A D / ← →", "action": "Girar"},
         {"key": "Mayús", "action": "Impulso ERS"},
         {"key": "C", "action": "Cámara"},
-        {"key": "Esc", "action": "Pausa"}
+        {"key": "Esc", "action": "Pausa"},
+        {"key": "Botones táctiles", "action": "Flechas para girar, FRENO, GAS y ERS"}
       ],
       "addedAt": "2026-12-17"
     }
